@@ -11,7 +11,7 @@ the **Microprocessor and Microcontroller Lab (EC01)** course.
 
 ## About the Project
 
-The idea was to make late-night office cab travel a bit safer — a single key switch that, when pressed, sends an SMS with the cab's live GPS coordinates to the company and a personal contact.
+The idea was to make late-night office cab travel a bit safer: a single key switch that, when pressed, sends an SMS with the cab's live GPS coordinates to the company and a personal contact.
 
 A GPS module keeps reading location data in the background, and a microcontroller (we used an AT89C51, interfaced through a MAX232 level shifter) reads that data, formats it into a readable message, and hands it off to a GSM module to actually send the SMS over the phone network. An LCD and keypad handle the on-device status and input.
 
