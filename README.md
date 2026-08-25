@@ -3,12 +3,6 @@
 A GPS/GSM based safety system for tracking office cabs, built as part of
 the **Microprocessor and Microcontroller Lab (EC01)** course.
 
-## Team
-
-- Swathy Krishna Sajeev (B210055EC)
-- T K Sreevatsa Murthy (B210656EC)
-- Thondepu Moushmi (B210745EC)
-
 ## About the Project
 
 The idea was to make late-night office cab travel a bit safer: a single key switch that, when pressed, sends an SMS with the cab's live GPS coordinates to the company and a personal contact.
